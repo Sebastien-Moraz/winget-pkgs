@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: SebastienMoraz.Lantern
+PackageVersion: 0.6.2
+InstallerType: inno
+Scope: user
+UpgradeBehavior: install
+ProductCode: '{6F1C9A52-3B7E-4D0A-9C41-8E2B5D7A1F36}_is1'
+ReleaseDate: 2027-01-02
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Sebastien-Moraz/Lantern/releases/download/v0.6.2/Lantern-0.6.2-setup.exe
+  InstallerSha256: 169294A1B3E62482981D839F93DA185EC9DC3649E73606D6AD303C549259A56D
+ManifestType: installer
+ManifestVersion: 1.12.0

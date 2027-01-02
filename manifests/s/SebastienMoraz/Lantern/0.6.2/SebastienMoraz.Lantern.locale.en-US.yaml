@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: SebastienMoraz.Lantern
+PackageVersion: 0.6.2
+PackageLocale: en-US
+Publisher: Lantern
+PublisherUrl: https://github.com/Sebastien-Moraz/Lantern
+PublisherSupportUrl: https://github.com/Sebastien-Moraz/Lantern/issues
+Author: Sebastien Moraz
+PackageName: Lantern
+PackageUrl: https://github.com/Sebastien-Moraz/Lantern
+License: PolyForm Noncommercial 1.0.0
+LicenseUrl: https://github.com/Sebastien-Moraz/Lantern/blob/v0.6.2/LICENSE
+ShortDescription: Video player for Jellyfin and local files
+Description: Lantern plays the films and series of a Jellyfin server, and local files, with libmpv. Its interface is available in English and French.
+Tags:
+- jellyfin
+- media-player
+- mpv
+- video-player
+ReleaseNotes: |-
+  - Show tag-derived genres (Romance, Slice of life, School, Isekai, etc.) on item detail pages
+  - Configurable HDR to SDR tone-mapping on desktop
+  - Quick actions on home cards (mark watched, favorite, remove from Continue Watching)
+  - Lantern Handoff between desktop and Android TV
+  - More robust SyncPlay with remote servers, and a 4 MiB stream buffer
+ReleaseNotesUrl: https://github.com/Sebastien-Moraz/Lantern/releases/tag/v0.6.2
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

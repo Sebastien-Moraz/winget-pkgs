@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.12.0.schema.json
+
+PackageIdentifier: SebastienMoraz.Lantern
+PackageVersion: 0.6.2
+PackageLocale: fr-FR
+Publisher: Lantern
+PublisherUrl: https://github.com/Sebastien-Moraz/Lantern
+PublisherSupportUrl: https://github.com/Sebastien-Moraz/Lantern/issues
+Author: Sebastien Moraz
+PackageName: Lantern
+PackageUrl: https://github.com/Sebastien-Moraz/Lantern
+License: PolyForm Noncommercial 1.0.0
+LicenseUrl: https://github.com/Sebastien-Moraz/Lantern/blob/v0.6.2/LICENSE
+ShortDescription: Lecteur vidéo pour Jellyfin et les fichiers locaux
+Description: Lantern lit les films et séries d'un serveur Jellyfin, ainsi que les fichiers locaux, avec libmpv. Son interface est disponible en français et en anglais.
+Tags:
+- jellyfin
+- media-player
+- mpv
+- video-player
+ReleaseNotes: |-
+  - Affichage des genres issus des tags (Romance, Tranche de vie, École, Isekai, etc.) sur les fiches détaillées
+  - Tone-mapping HDR vers SDR configurable sur ordinateur
+  - Actions rapides sur les cartes de l'accueil (marquer comme vu, favori, retirer de « Reprendre »)
+  - Lantern Handoff entre l'ordinateur et Android TV
+  - SyncPlay plus robuste avec les serveurs distants, et tampon de flux de 4 Mio
+ReleaseNotesUrl: https://github.com/Sebastien-Moraz/Lantern/releases/tag/v0.6.2
+ManifestType: locale
+ManifestVersion: 1.12.0
